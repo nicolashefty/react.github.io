@@ -3,28 +3,22 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "react": "^16.8.6",
-    "react-dom": "^16.8.6",
-    "react-native": "^0.59.6",
-    "react-scripts": "2.1.8"
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0",
+    "prop-types": "^15.8.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
-    "start-sw": "http-server ./build"
+    "start": "vite",
+    "build": "vite build",
+    "test": "vitest",
+    "start-sw": "vite preview --port 8080"
   },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "browserslist": [
-    ">0.2%",
-    "not dead",
-    "not ie <= 11",
-    "not op_mini all"
-  ],
   "devDependencies": {
-    "http-server": "^0.11.1"
+    "vite": "^8.4.2",
+    "vitest": "^4.1.12",
+    "happy-dom": "^21.0.4"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   }
 }

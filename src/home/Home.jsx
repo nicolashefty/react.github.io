@@ -1,6 +1,6 @@
 import React, { Component } from 'react'
-import HomePageView from './HomeView.js'
-import Trucks from './TruckModel.js'
+import HomePageView from './HomeView'
+import Trucks from './TruckModel'
 import './Home.css'
 
 class HomePageControl extends Component {
